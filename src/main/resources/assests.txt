@@ -1,1 +1,4 @@
 https://github.com/eazybytes/microservices
+
+
+Docker build command: docker build . -t coderrj10/accounts:s4
