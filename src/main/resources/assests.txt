@@ -2,3 +2,7 @@ https://github.com/eazybytes/microservices
 
 
 Docker build command: docker build . -t coderrj10/accounts:s4
+Docker run command: docker run -p 8080:8080 coderrj10/accounts:s4
+Docker run detached command: docker run -d -p 8080:8080 coderrj10/accounts:s4
+To see all running containers: docker ps
+To stop a container: docker stop <container_id>
